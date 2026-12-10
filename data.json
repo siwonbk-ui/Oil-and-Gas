@@ -16,10 +16,10 @@
             {
                 "country": "Malaysia",
                 "code": "MY",
-                "price": 27.95,
+                "price": 28.02,
                 "unit": "THB/L",
                 "trend": "up",
-                "change": "+0.14",
+                "change": "+0.07",
                 "type": "RON 95",
                 "color": "var(--color-my)",
                 "flag": "🇲🇾"
@@ -27,7 +27,7 @@
             {
                 "country": "Singapore",
                 "code": "SG",
-                "price": 86.72,
+                "price": 86.63,
                 "unit": "THB/L",
                 "trend": "down",
                 "change": "-0.09",
@@ -40,8 +40,8 @@
                 "code": "ID",
                 "price": 24.51,
                 "unit": "THB/L",
-                "trend": "up",
-                "change": "+0.03",
+                "trend": "flat",
+                "change": "+0.00",
                 "type": "Pertamax",
                 "color": "var(--color-id)",
                 "flag": "🇮🇩"
@@ -49,10 +49,10 @@
             {
                 "country": "Vietnam",
                 "code": "VN",
-                "price": 30.24,
+                "price": 30.32,
                 "unit": "THB/L",
-                "trend": "down",
-                "change": "-0.02",
+                "trend": "up",
+                "change": "+0.08",
                 "type": "RON 95",
                 "color": "var(--color-vn)",
                 "flag": "🇻🇳"
@@ -60,10 +60,10 @@
             {
                 "country": "Philippines",
                 "code": "PH",
-                "price": 44.7,
+                "price": 44.75,
                 "unit": "THB/L",
                 "trend": "up",
-                "change": "+0.02",
+                "change": "+0.05",
                 "type": "Gasoline 95",
                 "color": "var(--color-ph)",
                 "flag": "🇵🇭"
@@ -71,10 +71,10 @@
             {
                 "country": "Laos",
                 "code": "LA",
-                "price": 49.18,
+                "price": 49.16,
                 "unit": "THB/L",
                 "trend": "down",
-                "change": "-0.09",
+                "change": "-0.02",
                 "type": "Regular 95",
                 "color": "var(--color-la)",
                 "flag": "🇱🇦"
@@ -82,7 +82,6 @@
         ],
         "history": {
             "labels": [
-                "Nov 10",
                 "Nov 11",
                 "Nov 12",
                 "Nov 13",
@@ -111,13 +110,13 @@
                 "Dec 06",
                 "Dec 07",
                 "Dec 08",
-                "Dec 09"
+                "Dec 09",
+                "Dec 10"
             ],
             "datasets": [
                 {
                     "label": "Thailand",
                     "data": [
-                        39.84,
                         39.34,
                         39.34,
                         39.34,
@@ -146,6 +145,7 @@
                         38.19,
                         38.19,
                         38.19,
+                        38.19,
                         38.19
                     ],
                     "borderColor": "#ef4444",
@@ -155,7 +155,6 @@
                 {
                     "label": "Singapore",
                     "data": [
-                        86.55,
                         86.55,
                         86.48,
                         86.42,
@@ -184,7 +183,8 @@
                         86.72,
                         86.8,
                         86.81,
-                        86.72
+                        86.72,
+                        86.63
                     ],
                     "borderColor": "#10b981",
                     "backgroundColor": "rgba(16, 185, 129, 0.1)",
@@ -193,7 +193,6 @@
                 {
                     "label": "Malaysia",
                     "data": [
-                        16.92,
                         16.93,
                         32.04,
                         32.12,
@@ -222,7 +221,8 @@
                         27.79,
                         27.79,
                         27.81,
-                        27.95
+                        27.95,
+                        28.02
                     ],
                     "borderColor": "#f59e0b",
                     "backgroundColor": "rgba(245, 158, 11, 0.1)",
@@ -231,7 +231,6 @@
                 {
                     "label": "Indonesia",
                     "data": [
-                        24.27,
                         24.37,
                         24.38,
                         24.35,
@@ -260,6 +259,7 @@
                         24.43,
                         24.51,
                         24.48,
+                        24.51,
                         24.51
                     ],
                     "borderColor": "#6366f1",
@@ -269,7 +269,6 @@
                 {
                     "label": "Vietnam",
                     "data": [
-                        30.13,
                         30.13,
                         30.22,
                         30.23,
@@ -298,7 +297,8 @@
                         30.38,
                         30.28,
                         30.26,
-                        30.24
+                        30.24,
+                        30.32
                     ],
                     "borderColor": "#ec4899",
                     "backgroundColor": "rgba(236, 72, 153, 0.1)",
@@ -307,7 +307,6 @@
                 {
                     "label": "Philippines",
                     "data": [
-                        44.5,
                         44.45,
                         44.46,
                         44.39,
@@ -336,7 +335,8 @@
                         44.61,
                         44.67,
                         44.68,
-                        44.7
+                        44.7,
+                        44.75
                     ],
                     "borderColor": "#3b82f6",
                     "backgroundColor": "rgba(59, 130, 246, 0.1)",
@@ -345,7 +345,6 @@
                 {
                     "label": "Laos",
                     "data": [
-                        49.48,
                         49.44,
                         49.39,
                         49.3,
@@ -374,7 +373,8 @@
                         49.2,
                         49.18,
                         49.27,
-                        49.18
+                        49.18,
+                        49.16
                     ],
                     "borderColor": "#8b5cf6",
                     "backgroundColor": "rgba(139, 92, 246, 0.1)",
@@ -400,10 +400,10 @@
             {
                 "country": "Malaysia",
                 "code": "MY",
-                "price": 36.12,
+                "price": 35.8,
                 "unit": "THB/L",
-                "trend": "up",
-                "change": "+0.18",
+                "trend": "down",
+                "change": "-0.32",
                 "type": "Diesel",
                 "color": "var(--color-my)",
                 "flag": "🇲🇾"
@@ -411,10 +411,10 @@
             {
                 "country": "Singapore",
                 "code": "SG",
-                "price": 105.76,
+                "price": 105.88,
                 "unit": "THB/L",
-                "trend": "down",
-                "change": "-0.04",
+                "trend": "up",
+                "change": "+0.12",
                 "type": "Diesel",
                 "color": "var(--color-sg)",
                 "flag": "🇸🇬"
@@ -422,10 +422,10 @@
             {
                 "country": "Indonesia",
                 "code": "ID",
-                "price": 41.56,
+                "price": 41.5,
                 "unit": "THB/L",
                 "trend": "down",
-                "change": "-0.10",
+                "change": "-0.06",
                 "type": "Diesel",
                 "color": "var(--color-id)",
                 "flag": "🇮🇩"
@@ -433,10 +433,10 @@
             {
                 "country": "Vietnam",
                 "code": "VN",
-                "price": 37.33,
+                "price": 37.31,
                 "unit": "THB/L",
                 "trend": "down",
-                "change": "-0.03",
+                "change": "-0.02",
                 "type": "Diesel",
                 "color": "var(--color-vn)",
                 "flag": "🇻🇳"
@@ -446,8 +446,8 @@
                 "code": "PH",
                 "price": 45.36,
                 "unit": "THB/L",
-                "trend": "down",
-                "change": "-0.04",
+                "trend": "flat",
+                "change": "+0.00",
                 "type": "Diesel",
                 "color": "var(--color-ph)",
                 "flag": "🇵🇭"
@@ -455,10 +455,10 @@
             {
                 "country": "Laos",
                 "code": "LA",
-                "price": 50.99,
+                "price": 50.95,
                 "unit": "THB/L",
-                "trend": "up",
-                "change": "+0.01",
+                "trend": "down",
+                "change": "-0.04",
                 "type": "Diesel",
                 "color": "var(--color-la)",
                 "flag": "🇱🇦"
@@ -466,7 +466,6 @@
         ],
         "history": {
             "labels": [
-                "Nov 10",
                 "Nov 11",
                 "Nov 12",
                 "Nov 13",
@@ -495,13 +494,13 @@
                 "Dec 06",
                 "Dec 07",
                 "Dec 08",
-                "Dec 09"
+                "Dec 09",
+                "Dec 10"
             ],
             "datasets": [
                 {
                     "label": "Thailand",
                     "data": [
-                        41.79,
                         40.79,
                         40.79,
                         40.79,
@@ -516,6 +515,7 @@
                         39.94,
                         39.94,
                         39.94,
+                        39.34,
                         39.34,
                         39.34,
                         39.34,
@@ -539,7 +539,6 @@
                 {
                     "label": "Singapore",
                     "data": [
-                        106.44,
                         106.61,
                         106.9,
                         107.12,
@@ -568,7 +567,8 @@
                         105.99,
                         105.97,
                         105.8,
-                        105.76
+                        105.76,
+                        105.88
                     ],
                     "borderColor": "#10b981",
                     "backgroundColor": "rgba(16, 185, 129, 0.1)",
@@ -577,7 +577,6 @@
                 {
                     "label": "Malaysia",
                     "data": [
-                        24.02,
                         24.03,
                         40.32,
                         40.42,
@@ -606,7 +605,8 @@
                         35.92,
                         35.92,
                         35.94,
-                        36.12
+                        36.12,
+                        35.8
                     ],
                     "borderColor": "#f59e0b",
                     "backgroundColor": "rgba(245, 158, 11, 0.1)",
@@ -615,7 +615,6 @@
                 {
                     "label": "Indonesia",
                     "data": [
-                        41.75,
                         41.65,
                         41.67,
                         41.59,
@@ -644,7 +643,8 @@
                         41.65,
                         41.64,
                         41.66,
-                        41.56
+                        41.56,
+                        41.5
                     ],
                     "borderColor": "#6366f1",
                     "backgroundColor": "rgba(99, 102, 241, 0.1)",
@@ -653,7 +653,6 @@
                 {
                     "label": "Vietnam",
                     "data": [
-                        36.45,
                         36.52,
                         36.57,
                         36.62,
@@ -682,7 +681,8 @@
                         37.25,
                         37.3,
                         37.36,
-                        37.33
+                        37.33,
+                        37.31
                     ],
                     "borderColor": "#ec4899",
                     "backgroundColor": "rgba(236, 72, 153, 0.1)",
@@ -691,7 +691,6 @@
                 {
                     "label": "Philippines",
                     "data": [
-                        45.22,
                         45.28,
                         45.3,
                         45.22,
@@ -720,6 +719,7 @@
                         45.36,
                         45.34,
                         45.4,
+                        45.36,
                         45.36
                     ],
                     "borderColor": "#3b82f6",
@@ -729,7 +729,6 @@
                 {
                     "label": "Laos",
                     "data": [
-                        50.56,
                         50.62,
                         50.63,
                         50.64,
@@ -758,7 +757,8 @@
                         51.1,
                         51.06,
                         50.98,
-                        50.99
+                        50.99,
+                        50.95
                     ],
                     "borderColor": "#8b5cf6",
                     "backgroundColor": "rgba(139, 92, 246, 0.1)",
@@ -767,7 +767,7 @@
             ]
         }
     },
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-10",
     "trends_th": {
         "last_known_prices": {
             "gasoline": 38.19,
